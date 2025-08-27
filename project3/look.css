@@ -1,0 +1,35 @@
+#outer{
+    background-color: red;
+}
+body {
+    height: 100%;
+    background: 
+        linear-gradient(to bottom, rgba(0,0,0,1), rgba(255,0,0,0.5)),
+        url(images/alexandru-stavrica.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+h2,h3,p,ul{
+    color:white;
+}
+a:link,a:visited,a:hover,a:active {
+    color: white;
+}
+
+img{
+    width: 100px;
+    height:100px;
+}
+.chefimage{
+    width:200px;
+    height:50px;
+}
+
+button{
+    background-color:white;
+    color:rgb(4, 228, 4);
+}
+#copyright{
+    color:rgb(5, 5, 202);
+}
